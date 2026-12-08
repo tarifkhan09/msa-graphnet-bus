@@ -1,0 +1,10 @@
+stem,cohort,sample_id,label,type,histology,birads
+A_benign0,Center A,Benign_595,0,benign,,
+A_benign1,Center A,Benign_593,0,benign,,
+A_malignant0,Center A,Malignant_216,1,malignant,,
+B_cystic,Center B (BUS-BRA),Benign_original_image_1170,0,cystic,fibrocystic changes,4.0
+B_fibroadenoma,Center B (BUS-BRA),Benign_original_image_1105,0,fibroadenoma,fibroadenoma,3.0
+B_malignant,Center B (BUS-BRA),Malignant_original_image_576,1,malignant,invasive ductal carcinoma,4.0
+U_benign0,BUS-UCLM,DAPA_002,0,benign,,
+U_benign1,BUS-UCLM,STSP_002,0,benign,,
+U_malignant0,BUS-UCLM,CHSP_007,1,malignant,,

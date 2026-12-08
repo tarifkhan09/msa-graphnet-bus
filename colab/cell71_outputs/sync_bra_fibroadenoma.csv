@@ -1,0 +1,3 @@
+model,threshold,fibroadenoma_n,fibroadenoma_mean_prob,fibroadenoma_accuracy,bra_all_auroc
+E7c,0.4992,835,0.5854,0.4012,0.6941
+E7c_sync,0.5994,835,0.5464,0.5257,0.6356

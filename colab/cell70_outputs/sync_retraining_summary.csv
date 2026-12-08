@@ -1,0 +1,5 @@
+experiment,test_auroc_mean,test_auroc_sd_ddof1,ens_auroc,ens_accuracy,ens_sensitivity,ens_specificity,threshold
+E7c,0.9435,0.0014,0.9610,0.8837,0.9072,0.8644,0.4992
+E7c_sync,0.8939,0.0562,0.9448,0.8698,0.8557,0.8814,0.5994
+E10_merged,0.9180,0.0033,0.9293,0.8507,0.7553,0.9103,0.6873
+E10_sync,0.8977,0.0045,0.9147,0.8405,0.8191,0.8538,0.5770

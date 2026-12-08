@@ -1,0 +1,18 @@
+Cell 70 printed output (Colab, T4, 2026-11-14), values rounded to 4 decimals by the cell.
+Synchronized cache: 8 shards (dev 1287 x4, bra 1320 x4); seeded augmentation reproducible: True
+
+E7c_sync  (configuration copied from E7c)
+  seed 42: val 0.9173  test 0.9324  (best epoch 43, 9.9 min)
+  seed 43: val 0.9248  test 0.9199  (best epoch 33, 8.1 min)
+  seed 44: val 0.8924  test 0.8295  (best epoch 14, 4.9 min)
+E10_sync  (configuration copied from E10_merged)
+  seed 42: val 0.9086  test 0.9017  (best epoch 47, 23.5 min)
+  seed 43: val 0.9123  test 0.8928  (best epoch 39, 20.6 min)
+  seed 44: val 0.9114  test 0.8987  (best epoch 66, 30.1 min)
+
+ORIGINAL vs SYNCHRONIZED  (internal test; E7c n=215, E10 n=489)
+experiment  test_auroc_mean  test_auroc_sd_ddof1  ens_auroc  ens_accuracy  ens_sensitivity  ens_specificity  threshold
+       E7c           0.9435               0.0014     0.9610        0.8837           0.9072           0.8644     0.4992
+  E7c_sync           0.8939               0.0562     0.9448        0.8698           0.8557           0.8814     0.5994
+E10_merged           0.9180               0.0033     0.9293        0.8507           0.7553           0.9103     0.6873
+  E10_sync           0.8977               0.0045     0.9147        0.8405           0.8191           0.8538     0.5770

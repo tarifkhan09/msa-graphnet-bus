@@ -1,0 +1,9 @@
+stem,sample_id,cohort,label,p_ensemble,histology,birads
+E0,bra_Benign_original_image_830,bus_bra,0,0.9896,fibroadenoma,4
+E1,bra_Malignant_original_image_413,bus_bra,1,0.0226,invasive ductal carcinoma,4
+E2,bra_Malignant_original_image_92,bus_bra,1,0.0007,invasive ductal carcinoma,4
+E3,bra_Benign_original_image_120,bus_bra,0,0.99,galactocele,4
+E4,bra_Malignant_original_image_113,bus_bra,1,0.0021,invasive ductal carcinoma,3
+E5,bra_Malignant_original_image_112,bus_bra,1,0.3445,invasive ductal carcinoma,3
+E6,dev_Benign_127,development,0,1.0,n/a,n/a
+E7,dev_Malignant_389,development,1,0.2675,n/a,n/a
